@@ -1,0 +1,33 @@
+{
+  "_comment": "Sample watch-queue schema. Three live states plus resolved. 'due' rows carry a date; 'pending' rows need one or get demoted; 'triggers' fire on a condition rather than a date. Counts in packets come from these headers, never by counting bullets. Replace all items with your own.",
+  "schema": 1,
+  "updated": "YYYY-MM-DD (what changed last)",
+  "due": [
+    {
+      "date": "2026-01-15",
+      "item": "A dated event or deadline worth tracking (replace this).",
+      "instrument": "Which row or theory this bears on.",
+      "source_entry": "The entry that opened it."
+    }
+  ],
+  "pending": [
+    {
+      "item": "Something live that needs a date assigned or gets demoted.",
+      "source_entry": "The entry that opened it."
+    }
+  ],
+  "resolved": [
+    {
+      "date": "2026-01-20",
+      "item": "A formerly-due item, with the answer that resolved it.",
+      "source_entry": "The entry that closed it."
+    }
+  ],
+  "triggers": [
+    {
+      "condition": "Fire when X happens, not on a date.",
+      "instrument": "Which row this watches.",
+      "source_entry": "The entry that set it."
+    }
+  ]
+}
