@@ -64,6 +64,8 @@ writing anything else.
 - Corrections are **new dated entries**, never silent edits. Absence claims
   ("never / already / missed") require a grep of the whole corpus first.
 - Copy any incoming paste into a `source-*` file the same turn it arrives.
+- If a paste, extraction, or URL yields only a fragment (paywall, gating, a
+  truncated body), stop and say so — never file the partial as if complete.
 - Grade claims A (primary-verified) / B (relayed) / C (inference); advisor-model
   output is B until checked. Counts and numbers come from headers and primaries,
   not memory.
@@ -80,8 +82,9 @@ writing anything else.
    The generator prints "showing N of M"; quote it, don't recount.
 4. **Entry numbers unreliable in old files:** only recent entries carry
    `(entry N)` in the H1. Never infer sequence from filenames.
-5. **Board is byte-capped:** any addition must be paid for by a cut. Cut
-   duplication and process narration, never argument.
+5. **Board is byte-capped.** When it fills, roll settled history into a monthly
+   digest and keep only live rows here — don't trim argument, and don't just
+   raise the cap. Cut duplication and process narration, never argument.
 
 ## Where the details live
 

@@ -3,8 +3,10 @@
 **Updated:** YYYY-MM-DD (entry N). **Cache, not record.** Where this board and
 the dated log disagree, **the log wins**; correct the board. Rewritten in place,
 never appended. **Soft cap ~16 KB (~4K tokens)** — over it, distill rather than
-grow: promote detail into a dated entry, or roll a closed month into a digest.
-What changed last session belongs in the newest entry, not here.
+grow. The structural fix is to roll settled history into a monthly digest and
+keep only live rows here; trimming argument or just raising the cap are last
+resorts, not the answer. What changed last session belongs in the newest entry,
+not here.
 
 ## Boot sequence (budget ~15K tokens — do not read the log whole)
 
@@ -29,6 +31,19 @@ What changed last session belongs in the newest entry, not here.
 | source index | `SOURCES.md` |
 | packet generator | `scripts/packet.py` (read-only) |
 | operator note | `OPERATORS.md` |
+
+## What to read next
+
+This board is the hub. Given it alone, pull these files to reconstruct context:
+
+1. The watch queue — the dated calendar: what is live, what is coming.
+2. The newest dated entry — the most recent findings; never the whole log.
+3. The monthly digest — settled history the board rolled out (arc + entry↔file table).
+4. The source index — provenance for any claim.
+5. Any large frozen theory document — by section only, when the thesis is in question.
+6. The ops note — how to write to the ledger without breaking it.
+
+Rule: the board is cache, the dated log is record. On disagreement the log wins.
 
 ## Thesis
 

@@ -48,17 +48,20 @@ Two model stations and one human:
 Broad sweeps and second opinions can rotate through other models, expensive
 ones included. They're graded the same way: a B is a B whoever wrote it.
 
-Four kinds of files:
+Five kinds of files:
 
 - an **append-only dated log** — the record; old entries are frozen;
 - a **state board** — a cache, with "the log wins" printed at the top and a soft
-  size cap so it gets distilled rather than grown;
+  size cap so it gets distilled rather than grown; it stays a lean hub by rolling
+  settled history into the digest below;
+- a **monthly digest** — the derived rollup; when the board fills, settled history
+  moves here so the board keeps only live rows (roll up, don't trim or raise the cap);
 - a **source index** — one row per archived document, with key links;
 - a **watch queue** — due (dated), pending (undated), resolved, triggers.
 
 ## The discipline
 
-Eight rules do the most work:
+Eight rules do the most work (a ninth covers partial sources):
 
 1. **Evidence grades.** A = verified against primaries, B = relayed, C =
    inference. Model self-reports — including the ledger's own summaries — are
@@ -75,6 +78,9 @@ Eight rules do the most work:
 8. **Context transfer via packet.** The test isn't whether the packet reads
    well; it's whether a stranger reconstructs the project without inventing
    anything.
+9. **Partial source, partial filing.** When a paste, extraction, or URL yields
+   only a fragment — paywall, gating, a truncated body — say so and ask. Never
+   file the fragment as if it were the whole.
 
 ## The transfer test
 
